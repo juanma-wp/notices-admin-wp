@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output (uncomment if you want to exclude build files)
+# build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional: local environment
+.env
+.env.local
+
+

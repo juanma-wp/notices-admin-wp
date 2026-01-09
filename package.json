@@ -1,0 +1,16 @@
+{
+	"name": "notices-showcase",
+	"version": "1.0.0",
+	"description": "Simple command that launches a notice message on all admin pages",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^27.0.0"
+	},
+	"dependencies": {
+		"@wordpress/icons": "^11.4.0",
+		"@wordpress/notices": "^5.37.0"
+	}
+}
